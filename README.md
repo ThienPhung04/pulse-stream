@@ -1,5 +1,3 @@
-> **Note:** Check `V2_ENGINEERING.md` for the latest V2 implementation, current limitations, and updated commands. Unless noted otherwise, the benchmark numbers below are from V1.
-
 # PulseStream
 
 A payment-event stream processor I built with event-time windows, business-key deduplication, and transactional offset checkpoints. It can run locally via JSONL replay with zero external services, or connect to a single Kafka broker using the optional adapter.
